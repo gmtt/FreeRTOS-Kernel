@@ -132,7 +132,7 @@
  * time order, with the nearest expiry time at the front of the list.  Only the
  * timer service task is allowed to access these lists.
  * xActiveTimerList1 and xActiveTimerList2 could be at function scope but that
- * breaks some kernel aware debuggers, and debuggers that reply on removing the
+ * breaks some kernel aware debuggers, and debuggers that rely on removing the
  * static qualifier. */
     PRIVILEGED_DATA static List_t xActiveTimerList1;
     PRIVILEGED_DATA static List_t xActiveTimerList2;
